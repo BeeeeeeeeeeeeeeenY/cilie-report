@@ -126,13 +126,13 @@ table.cmp th:nth-child(2){width:auto}table.cmp th:nth-child(3){width:30%}
 <nav class="site-tabs" aria-label="阶段">
   <a href="./">一、方案<small>调研 · 架构 · 原型 · 开发计划 · 2026-11-04</small></a>
   <a href="./demo.html">二、Demo 初步研发与测试<small>五模块 · 模拟环境 · 六轮实验 · 七喵接上 AI · 2026-11-18</small></a>
-  <a href="./status.html" class="on">三、产品现状<small>学生会经历什么 · 里面有什么 · 验过和没验的 · 2026-11-18</small></a>
+  <a href="./status.html" class="on">三、产品现状<small>学生会经历什么 · 里面有什么 · 验过和没验的 · 2026-11-26</small></a>
 </nav>
 
 <header class="hero">
   <h1>词猎产品现状</h1>
   <p class="sub">词猎现在是一个用手机浏览器打开的背单词应用，给初中生和高中生用。一个学生从第一次打开，到每周给家长看一封信，这条路已经全部做出来并放到了线上。还没有一个真学生用过。</p>
-  <div class="meta">2026-11-18 写 · 说的是这一天线上的版本 · 怎么一步步做到这里的，见前两个标签</div>
+  <div class="meta">2026-11-18 写，2026-11-26 更新 · 说的是 11 月 26 日线上的版本 · 怎么一步步做到这里的，见前两个标签</div>
 </header>
 
 <nav class="toc">
@@ -156,8 +156,9 @@ table.cmp th:nth-child(2){width:auto}table.cmp th:nth-child(3){width:30%}
     <div class="card"><div class="big">3554 <small>个词</small></div>要教的词。照教育部现行的高中英语课程标准的词汇表来定，初中和高中都在里面。</div>
     <div class="card"><div class="big">7 × 5 <small>层</small></div>游戏画面是七个宇宙，每个宇宙五层，一层装大约一百个词。</div>
     <div class="card"><div class="big">7 <small>样</small></div>一条叫七喵的金鱼出面做的事。其中六样的内容是大模型写的，一样是按规则排的课表。</div>
-    <div class="card"><div class="big">0 <small>个</small></div>用过它的真学生。也还没有在真手机上打开用过。</div>
+    <div class="card"><div class="big">0 <small>个</small></div>用过它的真学生。我们自己人里有一位在真手机上连着用了九天。</div>
   </div>
+  <p class="note"><strong>11 月 26 日更新。</strong>我们自己人里的第一位试用者连着用了九天，提了五条意见，照着改了这几处：每个要教的词都有了预先做好的读音，卡片上有喇叭，答完会自动读一遍，设置里能关；换一台设备登录，不会再把刚取回来的学习记录清掉；游戏里的词轮换着出，不再总是那几个；学完一轮的那一页和首页，写明了什么时候再回来。</p>
   <p class="note">词猎最初的设想是一台专用的小设备。现在做的是它的软件版，先用软件把「怎么教、怎么排复习」验清楚，设备放在后面。</p>
 </section>
 
@@ -278,11 +279,11 @@ table.cmp th:nth-child(2){width:auto}table.cmp th:nth-child(3){width:30%}
   <table>
     <thead><tr><th style="min-width:6em">什么</th><th>到什么程度</th></tr></thead>
     <tbody>
-      <tr><td><span class="tag hi">验过</span><br>程序没写错</td><td>自动测试四套全过：手机端 245 项，服务端 81 项，词库 37 项，测试台（跑假学生的那套程序）90 项。第二个标签里写的 236 和 76 是当天早些时候的数。</td></tr>
+      <tr><td><span class="tag hi">验过</span><br>程序没写错</td><td>自动测试四套全过：手机端 252 项，服务端 82 项，词库 38 项，测试台（跑假学生的那套程序）90 项。第二个标签里写的 236 和 76 是 11 月 18 日早些时候的数。</td></tr>
       <tr><td><span class="tag hi">验过</span><br>整条路走得通</td><td>让电脑上的浏览器像新用户一样从头走：输码、起名、选高中、答完 100 题、看结果、回首页、点开课表、答题、答错、问七喵、打开战报、重置再来。每一步截图看过。</td></tr>
       <tr><td><span class="tag hi">验过</span><br>AI 这一段接得通</td><td>在线上建一个临时账号，放进几天的答题，让夜里的任务提前跑一次，再用学生的身份把例句、对比卡、故事取回来，用家长的链接打开家长页。跑完把账号删掉。</td></tr>
       <tr><td><span class="tag mid">只在假学生身上验过</span><br>排复习的算法</td><td>30 个假学生、90 天、六轮实验。假学生是一段模仿学生怎么记、怎么忘的程序，没有拿真人数据校准过。</td></tr>
-      <tr><td><span class="tag lo">没验</span><br>真手机</td><td>还没有在任何一台真手机上打开用过。各家手机的浏览器、断网、切到别的应用再回来，都只在电脑上试过。</td></tr>
+      <tr><td><span class="tag mid">只有一个人用过</span><br>真手机</td><td>我们自己人里有一位在苹果手机、安卓手机（在微信里打开）和电脑上连着用了九天，查出来换设备会丢记录的毛病，已经改了。改完之后她还没有再打开过，所以没有在她的设备上确认。别的牌子的手机、断网、切到别的应用再回来，仍然只在电脑上试过。</td></tr>
       <tr><td><span class="tag lo">没验</span><br>夜里和周日的自动任务</td><td>已经设好：每天凌晨三点半写例句、对比卡和记法，每周日凌晨四点半写故事和周信。设好之后还没到过点，第一次自己跑是 11 月 18 日夜里。</td></tr>
       <tr><td><span class="tag lo">没验</span><br>有没有用</td><td>摸底准不准、记法帮不帮得上、课表好不好、孩子愿不愿意天天来、游戏画面是吸引人还是分心。全都要等真学生。</td></tr>
     </tbody>
@@ -292,7 +293,10 @@ table.cmp th:nth-child(2){width:auto}table.cmp th:nth-child(3){width:30%}
 <section class="part" id="issues">
   <h2>已知的毛病<small>知道有、还没修的</small></h2>
   <ul>
-    <li><strong>发音是手机自带的朗读。</strong>没有预先录好的声音，不同手机读出来不一样，有的手机可能读不出来。</li>
+    <li><strong>读音和音标对不上的词。</strong>读音是电脑合成的美式女声，卡片上的音标是英式的，像 schedule、either、tomato 这类词，听到的和看到的不一样。</li>
+    <li><strong>有两种读法的词只读了一种。</strong>像 record、present 这样当名词和当动词读法不同的词有 66 个，每个只做了一个读音。</li>
+    <li><strong>读音没有人逐个听过。</strong>3554 个读音只抽着听了十几个，长短都查过没有异常，读错的要等用的人指出来。</li>
+    <li><strong>学完一轮想接着学，现在不行。</strong>试用者提过，要不要放开还没定。应用关着的时候也没法提醒学生回来。</li>
     <li><strong>游戏里的二十样东西偏小。</strong>和周围的小房子比不够显眼，学生不容易认出「这个词住在哪样东西里」。</li>
     <li><strong>开往上一层没有画面。</strong>一层学完，皮卡怎么自然地开到上一层，还没定。</li>
     <li><strong>课表只存在手机里。</strong>换一台手机，课表会重新排一遍，和原来的不一定一样。学过的词和进度会跟过来。</li>
@@ -317,7 +321,7 @@ table.cmp th:nth-child(2){width:auto}table.cmp th:nth-child(3){width:30%}
   <p class="note">应用的地址、试用码和管理后台的地址不写在这一页上，另外单独发。</p>
 </section>
 
-<footer>词猎 · 产品现状 · 2026-11-18。这一页只说现在是什么样。每一样是怎么定下来的、数字从哪儿来，在「二、Demo 初步研发与测试」里。</footer>
+<footer>词猎 · 产品现状 · 2026-11-18 写，2026-11-26 更新。这一页只说现在是什么样。每一样是怎么定下来的、数字从哪儿来，在「二、Demo 初步研发与测试」里。</footer>
 </div>
 </body>
 </html>
